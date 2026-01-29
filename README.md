@@ -5,6 +5,8 @@ A professional analytics interface for monitoring system performance and user me
 ## 🚀 Project Overview
 This dashboard allows users to monitor real-time activity metrics through interactive charts and dynamic filtering. It is built to demonstrate a scalable frontend structure using industry-standard libraries.
 
+**🔗 Live Demo:** https://dataflow-analytics-dashboard.netlify.app/
+
 ## 🛠 Tech Stack
 *   **React 19 (Vite)**: Core framework for UI.
 *   **TypeScript**: Static typing for data metrics and components.
