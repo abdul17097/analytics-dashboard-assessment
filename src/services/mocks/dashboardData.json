@@ -1,0 +1,60 @@
+{
+    "users": {
+        "total": 577,
+        "active": 543,
+        "inactive": 34
+    },
+    "uniqueLogins": {
+        "total": 374
+    },
+    "queriesExecuted": {
+        "total": 371800
+    },
+    "queriesBySource": [
+        {
+            "source": "Slack",
+            "value": 171000,
+            "percentage": 80,
+            "color": "#84cc16"
+        },
+        {
+            "source": "Microsoft Teams",
+            "value": 21000,
+            "percentage": 15,
+            "color": "#0ea5e9"
+        },
+        {
+            "source": "AWS Cloud",
+            "value": 7800,
+            "percentage": 8,
+            "color": "#0ea5e9"
+        },
+        {
+            "source": "Google Cloud",
+            "value": 2100,
+            "percentage": 4,
+            "color": "#f97316"
+        },
+        {
+            "source": "Oracle",
+            "value": 987,
+            "percentage": 2,
+            "color": "#f97316"
+        },
+        {
+            "source": "G Suite Gmail",
+            "value": 809,
+            "percentage": 1.5,
+            "color": "#f97316"
+        }
+    ],
+    "avgResponseTime": {
+        "value": 10.5
+    },
+    "firewallCalls": {
+        "total": 12500
+    },
+    "firewallResponseTime": {
+        "value": 2.47
+    }
+}
